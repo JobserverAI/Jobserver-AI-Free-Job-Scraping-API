@@ -1,0 +1,1 @@
+Use POST multipart/form-data to https://jobserver.ai/api-injector/fetchjobs
